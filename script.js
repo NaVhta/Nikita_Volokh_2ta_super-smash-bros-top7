@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', function() {
-    // Zmiana motywu
+
     const themeBtn = document.getElementById('themeBtn');
     const themeIcon = themeBtn.querySelector('i');
     const themeText = themeBtn.querySelector('span');
@@ -372,7 +372,7 @@ document.addEventListener('DOMContentLoaded', function() {
             
             document.body.appendChild(modal);
             
-            // Animacja pojawienia się
+
             setTimeout(() => {
                 modal.style.opacity = '1';
                 modalContent.style.transform = 'translateY(0)';

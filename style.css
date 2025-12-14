@@ -278,7 +278,7 @@ body {
     color: var(--accent-primary);
 }
 
-/* Sekcje główne */
+
 .main-content {
     padding: 30px;
 }
@@ -387,7 +387,7 @@ body {
     color: var(--text-primary);
 }
 
-/* Galeria automatyczna */
+
 .gallery-section {
     background-color: var(--bg-tertiary);
     border: 1px solid var(--border-color);
@@ -500,7 +500,7 @@ body {
     border-color: var(--accent-primary);
 }
 
-/* Tier List */
+
 .tier-list-container {
     margin-bottom: 30px;
 }
@@ -640,7 +640,7 @@ body {
     font-weight: bold;
 }
 
-/* Tabela */
+
 .table-container {
     overflow-x: auto;
     border-radius: 6px;
@@ -712,7 +712,7 @@ body {
     background-color: var(--accent-secondary);
 }
 
-/* Formularz */
+
 .vote-form {
     background-color: var(--bg-tertiary);
     padding: 25px;
@@ -1038,7 +1038,10 @@ body {
 .map-details strong, .tournament-info strong {
     color: var(--accent-primary);
 }
-
+.imap {
+    width:100%;
+    height:500px;
+}
 
 .footer {
     background-color: var(--bg-tertiary);
